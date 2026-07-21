@@ -2,7 +2,7 @@
 
 > Um caderno temático criado com apoio de Inteligência Artificial para estudar SQL, organizar conhecimentos e desenvolver habilidades de aprendizagem ativa utilizando o NotebookLM.
 
-![Capa do Projeto](img/capa-projeto.png)
+![Capa do Projeto](img/capa-projeto.png.png)
 
 ![SQL](https://img.shields.io/badge/SQL-Database-blue)
 ![NotebookLM](https://img.shields.io/badge/AI-NotebookLM-orange)
@@ -124,7 +124,7 @@ Durante o desenvolvimento do caderno temático foram estudados:
 
 As fontes abaixo foram utilizadas no NotebookLM para construção do guia:
 
-![Fontes utilizadas no NotebookLM](img/notebooklm-fontes.png)
+![Fontes utilizadas no NotebookLM](img/notebooklm-fontes.png.png)
 
 ---
 
@@ -263,7 +263,7 @@ Durante o desenvolvimento do projeto, foram realizados diferentes testes no Note
 
 A estratégia utilizada foi criar prompts específicos e analisar a qualidade das respostas geradas pela IA.
 
-![Testes de prompts no NotebookLM](img/notebooklm-prompts.png)
+![Testes de prompts no NotebookLM](img/notebooklm-prompts.png.png)
 
 ---
 
@@ -549,7 +549,7 @@ O NotebookLM foi utilizado para criar materiais de revisão sobre:
 - Window Functions.
 - Índices e otimização de consultas.
 
-![Resumo criado pelo NotebookLM](img/notebooklm-resumo.png)
+![Resumo criado pelo NotebookLM](img/notebooklm-resumo.png.png)
 
 ---
 
@@ -590,7 +590,7 @@ Consulta informações.
 SELECT *
 FROM clientes;
 ```
-![Exemplo de código SQL](img/sql-exemplo.png)
+![Exemplo de código SQL](img/sql-exemplo.png.png)
 ---
 
 ## WHERE
