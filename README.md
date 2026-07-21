@@ -2,6 +2,8 @@
 
 > Um caderno temático criado com apoio de Inteligência Artificial para estudar SQL, organizar conhecimentos e desenvolver habilidades de aprendizagem ativa utilizando o NotebookLM.
 
+![Capa do Projeto](img/capa-projeto.png)
+
 ![SQL](https://img.shields.io/badge/SQL-Database-blue)
 ![NotebookLM](https://img.shields.io/badge/AI-NotebookLM-orange)
 ![GitHub](https://img.shields.io/badge/Projeto-GitHub-black)
@@ -115,6 +117,14 @@ Durante o desenvolvimento do caderno temático foram estudados:
 - Window Functions
 - Índices
 - Otimização de consultas
+
+---
+
+# 📚 Curadoria de Fontes
+
+As fontes abaixo foram utilizadas no NotebookLM para construção do guia:
+
+![Fontes utilizadas no NotebookLM](img/notebooklm-fontes.png)
 
 ---
 
@@ -252,6 +262,8 @@ Durante o desenvolvimento do projeto, foram realizados diferentes testes no Note
 - Revisar e otimizar códigos SQL.
 
 A estratégia utilizada foi criar prompts específicos e analisar a qualidade das respostas geradas pela IA.
+
+![Testes de prompts no NotebookLM](img/notebooklm-prompts.png)
 
 ---
 
@@ -522,6 +534,25 @@ Durante os testes com o NotebookLM foram identificados alguns aprendizados impor
 
 ---
 
+# 📖 Resultado Final do Estudo
+
+O NotebookLM foi utilizado para criar materiais de revisão sobre:
+
+- Fundamentos de SQL.
+- Comandos SELECT, WHERE e ORDER BY.
+- Agrupamento com GROUP BY e HAVING.
+- Manipulação de dados com INSERT, UPDATE e DELETE.
+- Relacionamento entre tabelas com JOINs.
+- Subqueries.
+- CTEs.
+- Views.
+- Window Functions.
+- Índices e otimização de consultas.
+
+![Resumo criado pelo NotebookLM](img/notebooklm-resumo.png)
+
+---
+
 # 🚀 Projeto Prático SQL
 
 Como aplicação dos conhecimentos estudados, foi definido um cenário de análise de vendas.
@@ -559,7 +590,7 @@ Consulta informações.
 SELECT *
 FROM clientes;
 ```
-
+![Exemplo de código SQL](img/sql-exemplo.png)
 ---
 
 ## WHERE
